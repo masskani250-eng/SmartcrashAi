@@ -1,0 +1,85 @@
+{
+    "evaluation": "untouched held-out test set",
+    "threshold_source": "validation set",
+    "models": {
+        "Heavy": {
+            "threshold": 0.35,
+            "test_records": 3332,
+            "accuracy": 0.8571428571428571,
+            "crash_precision": 0.879950495049505,
+            "crash_recall": 0.948,
+            "crash_f1": 0.9127086007702182,
+            "normal_false_alarm_rate": 0.031209362808842653,
+            "confusion_matrix": [
+                [
+                    711,
+                    18,
+                    21
+                ],
+                [
+                    25,
+                    185,
+                    65
+                ],
+                [
+                    72,
+                    275,
+                    1960
+                ]
+            ]
+        },
+        "Light": {
+            "threshold": 0.68,
+            "test_records": 3063,
+            "accuracy": 0.8135814560888018,
+            "crash_precision": 0.9241935483870968,
+            "crash_recall": 0.9168,
+            "crash_f1": 0.9204819277108434,
+            "normal_false_alarm_rate": 0.017616580310880828,
+            "confusion_matrix": [
+                [
+                    573,
+                    22,
+                    30
+                ],
+                [
+                    13,
+                    371,
+                    124
+                ],
+                [
+                    34,
+                    348,
+                    1548
+                ]
+            ]
+        },
+        "Medium": {
+            "threshold": 0.66,
+            "test_records": 7225,
+            "accuracy": 0.8088581314878893,
+            "crash_precision": 0.9305717619603268,
+            "crash_recall": 0.951103160405486,
+            "crash_f1": 0.9407254497198466,
+            "normal_false_alarm_rate": 0.02044653349001175,
+            "confusion_matrix": [
+                [
+                    1595,
+                    42,
+                    40
+                ],
+                [
+                    32,
+                    1035,
+                    226
+                ],
+                [
+                    87,
+                    954,
+                    3214
+                ]
+            ]
+        }
+    },
+    "note": "Thresholds were selected before test evaluation and were not adjusted using test results."
+}

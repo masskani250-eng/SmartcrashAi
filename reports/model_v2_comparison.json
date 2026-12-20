@@ -1,0 +1,37 @@
+{
+    "test_records": 20694,
+    "models": {
+        "original": {
+            "accuracy": 0.7883444477
+        },
+        "experimental": {
+            "accuracy": 0.7894075577
+        },
+        "v2": {
+            "accuracy": 0.7889726491,
+            "crash_recall": 0.97,
+            "near_miss_recall": 0.8,
+            "normal_recall": 0.74,
+            "macro_f1": 0.77
+        }
+    },
+    "v2_confusion_matrix": [
+        [
+            3281,
+            63,
+            47
+        ],
+        [
+            126,
+            2499,
+            495
+        ],
+        [
+            390,
+            3246,
+            10547
+        ]
+    ],
+    "conclusion": "V2 did not meaningfully improve performance over the experimental model.",
+    "note": "Class metrics are rounded. All models use the same held-out test split."
+}

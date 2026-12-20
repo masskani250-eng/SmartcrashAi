@@ -1,0 +1,10 @@
+﻿{
+    "crash_threshold": 0.61,
+    "minimum_validation_recall": 0.95,
+    "validation_crash_precision": 0.899,
+    "validation_crash_recall": 0.9504,
+    "validation_false_alarm_rate": 0.0209,
+    "validation_accuracy": 0.7875,
+    "model_version": "V2",
+    "status": "experimental_validation_only"
+}

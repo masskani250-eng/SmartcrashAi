@@ -1,0 +1,28 @@
+{
+    "minimum_validation_crash_recall": 0.95,
+    "threshold_search": "0.05 to 0.99 in 0.01 increments",
+    "models": {
+        "Heavy": {
+            "threshold": 0.35,
+            "crash_precision": 0.8551401869158879,
+            "crash_recall": 0.9506493506493506,
+            "normal_false_alarm_rate": 0.04224137931034483,
+            "status": "experimental_validation_only"
+        },
+        "Light": {
+            "threshold": 0.68,
+            "crash_precision": 0.9297945205479452,
+            "crash_recall": 0.9509632224168126,
+            "normal_false_alarm_rate": 0.016376122556788168,
+            "status": "experimental_validation_only"
+        },
+        "Medium": {
+            "threshold": 0.66,
+            "crash_precision": 0.9284477784189267,
+            "crash_recall": 0.9526346950858496,
+            "normal_false_alarm_rate": 0.021087160262417994,
+            "status": "experimental_validation_only"
+        }
+    },
+    "note": "Thresholds selected on validation records only. Test records remain untouched."
+}
